@@ -18,12 +18,13 @@ https://tomcat.apache.org/tomcat-7.0-doc/setup.html
 
 Once you have Java and Tomcat installed, you can copy the Caxpy.war file and put that inside webapps folder of tomcat. Caxpy embeds HSQLDB and doesn’t need any external database system.
 
-First, download the latest release from the Caxpy downloads area
-Copy the downloaded war file into Tomcat’s webapp directory
-Restart tomcat if required, you should be able to see caxpy folder created inside “webapps” on successful deployment.
-Point your web-browser to http://localhost:8080/caxpy (Your tomcat may be running in different port, use the one your tomcat is configured )
-Login into the application using username : max and password : password
-Start using Caxpy
+1. First, download the latest release from [here](https://github.com/muthuspark/caxpy/blob/master/dist/caxpy.war?raw=true)
+2. Copy the downloaded war file into Tomcat’s webapp directory
+3. Restart tomcat if required, you should be able to see caxpy folder created inside “webapps” on successful deployment.
+4. Point your web-browser to http://localhost:8080/caxpy (Your tomcat may be running in different port, use the one your tomcat is configured )
+5. Login into the application using 
+`username : max and password : password`
+6. Start using Caxpy
 Remote users should be able to access Caxpy over the network by using the machine name instead of “localhost” in the URL shown above. If there is a problem, it could be due to a firewall running on the machine where Caxpy is installed – and you may have to reconfigure things so that for example “java.exe” is not blocked.
 
 #### Notes for Linux / Unix users
